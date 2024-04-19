@@ -1,5 +1,3 @@
-# Alune Wiki - Features
-
 Existing features are listed in our primary README. Here you will find features that are definitely planned and features that could be in the bot eventually, but aren't in the planned stage yet.
 
 # Planned
