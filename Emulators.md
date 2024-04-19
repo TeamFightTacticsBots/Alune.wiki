@@ -27,7 +27,8 @@ Below is an unordered list of emulators we tested during development. If you run
 
 Android Studio is the official Google IDE for Android. It can be downloaded [here](https://developer.android.com/studio) and comes with Android Virtual Devices (AVD). The AVD is resource intensive, but is the closest to a real device. Due to being built for developers, devices may need additional configuration and know-how, depending on your needs.
 
-AVDs are compatible with Hyper-V.
+AVDs are compatible with Hyper-V.  
+Supports the default ADB port `5555`.
 
 ## Google Play Games PC Developer Build
 
@@ -41,10 +42,12 @@ BlueStacks is likely the most popular Android emulator and can be configured to 
 
 You **have to** disable ads that interrupt gameplay in the settings: `Settings > Preferences > Allow BlueStacks to show Ads during gameplay`.
 
-BlueStacks is compatible with Hyper-V.
+BlueStacks is compatible with Hyper-V.  
+Supports the default ADB port `5555`. May use incrementing ports (`5556`, ...) depending on your setup.
 
 ## LDPLayer 9
 
 LDPlayer is a gaming-focussed emulator. It is of chinese origin, but comes with the bot requirements out of the box.
 
-LDPlayer 9 is partially compatible with Hyper-V, but will warn you about performance and recommends you to disable it. It is up to you whether you want to follow that recommendation.
+LDPlayer 9 is partially compatible with Hyper-V, but will warn you about performance and recommends you to disable it. It is up to you whether you want to follow that recommendation.  
+Supports the default ADB port `5555`.
