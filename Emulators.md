@@ -1,5 +1,3 @@
-# Alune Wiki - Emulators
-
 Contents:
 1. [General recommendations](#general-recommendations)
 2. [Android Studio](#android-studio)
@@ -7,7 +5,7 @@ Contents:
 4. [BlueStacks](#bluestacks)
 5. [LDPlayer 9](#ldplayer-9)
 
-## General recommendations
+# General recommendations
 
 - **Android version:** `7+` (Most emulators should run Android `10+` by default)
 - **CPU:** `4 Cores`
@@ -23,20 +21,20 @@ Each emulator mentions Hyper-V compatibility. Hyper-V is needed for Windows nati
 
 Below is an unordered list of emulators we tested during development. If you run into issues with any other emulators, please create an Issue and we'll see if we can add the info to this page.
 
-## Android Studio
+# Android Studio
 
 Android Studio is the official Google IDE for Android. It can be downloaded [here](https://developer.android.com/studio) and comes with Android Virtual Devices (AVD). The AVD is resource intensive, but is the closest to a real device. Due to being built for developers, devices may need additional configuration and know-how, depending on your needs.
 
 AVDs are compatible with Hyper-V.  
 Supports the default ADB port `5555`.
 
-## Google Play Games PC Developer Build
+# Google Play Games PC Developer Build
 
 TODO - Needs more info.
 
 The Google Play Games PC Develop Build is compatible with Hyper-V.
 
-## BlueStacks
+# BlueStacks
 
 BlueStacks is likely the most popular Android emulator and can be configured to follow the bot requirements.
 
@@ -45,7 +43,7 @@ You **have to** disable ads that interrupt gameplay in the settings: `Settings >
 BlueStacks is compatible with Hyper-V.  
 Supports the default ADB port `5555`. May use incrementing ports (`5556`, ...) depending on your setup.
 
-## LDPLayer 9
+# LDPLayer 9
 
 LDPlayer is a gaming-focussed emulator. It is of chinese origin, but comes with the bot requirements out of the box.
 
