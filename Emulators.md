@@ -43,7 +43,7 @@ You **have to** disable ads that interrupt gameplay in the settings: `Settings >
 BlueStacks is compatible with Hyper-V.  
 Supports the default ADB port `5555`. May use incrementing ports (`5556`, ...) depending on your setup.
 
-# LDPLayer 9
+# LDPlayer 9
 
 LDPlayer is a gaming-focussed emulator. It is of chinese origin, but comes with the bot requirements out of the box.
 
