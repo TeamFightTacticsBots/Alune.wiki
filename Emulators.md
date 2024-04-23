@@ -38,7 +38,7 @@ The Google Play Games PC Develop Build is compatible with Hyper-V.
 
 BlueStacks is likely the most popular Android emulator and can be configured to follow the bot requirements.
 
-Make sure to enable ADB in the settings: `Settings > Advanced > Android Debug Bridge (ADB)`
+Make sure to enable ADB in the settings: `Settings > Advanced > Android Debug Bridge (ADB)`.  
 Also, disable ads that interrupt gameplay in the settings: `Settings > Preferences > Allow BlueStacks to show Ads during gameplay`.
 
 BlueStacks is compatible with Hyper-V.  
