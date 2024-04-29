@@ -1,4 +1,7 @@
 Welcome to the Alune wiki!
 
-You can find a list of recommendations regarding emulators under the wiki page [Emulators](https://github.com/TeamFightTacticsBots/Alune/wiki/Emulators).
-You can find a list of planned and potential features under the wiki page [Features](https://github.com/TeamFightTacticsBots/Alune/wiki/Features).
+Alune is a mobile TFT bot, meaning it farms Teamfight Tactics pass experience/levels and event tokens on any emulator.  
+You can find downloads for Alune in our [releases](https://github.com/TeamFightTacticsBots/Alune/releases).
+
+You can find a list of recommendations regarding emulators under the wiki page [Emulators](https://github.com/TeamFightTacticsBots/Alune/wiki/Emulators).  
+Planned and potential features are listed in [Features](https://github.com/TeamFightTacticsBots/Alune/wiki/Features).
