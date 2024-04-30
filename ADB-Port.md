@@ -23,6 +23,6 @@ Edit the `devices.sh` file and put the following into the file:
 ./adb devices
 read -n1 -r -p "Press any key to continue..." key
 ```
-Save the file, then execute it. A terminal window should open, listing all your current ADB devices.  
+Save the file, then execute it (you may need to mark it as executable). A terminal window should open, listing all your current ADB devices.  
 If the list is empty, check that ADB is enabled in your emulator.  
 If you think you did everything right, please get in touch with us through an [Issue](https://github.com/TeamFightTacticsBots/Alune/issues/new) and mention which emulator you are using.
