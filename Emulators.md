@@ -46,7 +46,7 @@ BlueStacks is likely the most popular Android emulator and can be configured to 
 ### Enable ADB
 Make sure to enable ADB in the settings: `Settings > Advanced > Android Debug Bridge (ADB)`.
 
-![enable_adb](https://github.com/user-attachments/assets/87588978-6318-49ba-9dea-2ba754efcea5)
+![enable_adb](https://github.com/user-attachments/assets/2862a707-6cae-4f71-9433-64d2d2367146)
 
 **This is also where you can look up your ADB port. Some BlueStacks installations keep changing the port upon every start.**
 
