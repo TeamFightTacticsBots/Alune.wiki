@@ -38,11 +38,17 @@ The Google Play Games PC Develop Build is compatible with Hyper-V.
 
 BlueStacks is likely the most popular Android emulator and can be configured to follow the bot requirements.
 
-Make sure to enable ADB in the settings: `Settings > Advanced > Android Debug Bridge (ADB)`.  
-Also, disable ads that interrupt gameplay in the settings: `Settings > Preferences > Allow BlueStacks to show Ads during gameplay`.
+## Enable ADB
+Make sure to enable ADB in the settings: `Settings > Advanced > Android Debug Bridge (ADB)`.
+![settings](https://github.com/user-attachments/assets/488b48b9-795b-4fc1-95ac-ed10af6673cf)
+![enable_adb](https://github.com/user-attachments/assets/87588978-6318-49ba-9dea-2ba754efcea5)
+**This is also where you can look up your ADB port. Some BlueStacks installations keep changing the port upon every start.**
 
-BlueStacks is compatible with Hyper-V.  
-Supports the default ADB port `5555`. May use incrementing ports (`5556`, ...) depending on your setup.
+Also, disable ads that interrupt gameplay in the settings: `Settings > Preferences > Allow BlueStacks to show Ads during gameplay`.
+![disable_ads](https://github.com/user-attachments/assets/b8ad5f3c-228d-47dd-9fd3-5c6d9b5f606f)
+
+BlueStacks is compatible with Hyper-V.
+Supports the default ADB port `5555`. Some installations may use other ports, if 5555 is already taken or if permissions are missing to listen to the port.
 
 # LDPlayer 9
 
