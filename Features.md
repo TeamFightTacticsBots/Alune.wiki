@@ -2,17 +2,10 @@ Existing features are listed in our primary README. Here you will find features 
 
 # Planned
 
-1. More traits
-2. Using optional OCR for economy-based decisions (i.E. Saving up to 50 gold)
+1. Using optional OCR for economy-based decisions (i.E. Saving up to 50 gold)
    1. Includes rolling store cards
-3. A configuration file and or interface
-   1. ADB port
-   2. Which traits to buy
-   3. Logging level
-   4. Whether to use OCR
-4. Randomization of various sleep intervals
-5. Surrendering as early as possible
-6. Vote on one of the gates at the start of the game
+2. Randomization of various sleep intervals
+3. Vote on one of the gates at the start of the game
 
 # Potential
 1. Giving items to units 
