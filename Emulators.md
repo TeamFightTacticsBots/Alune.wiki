@@ -56,7 +56,7 @@ Also, disable ads that interrupt gameplay in the settings: `Settings > Preferenc
 ![disable_ads](https://github.com/user-attachments/assets/b8ad5f3c-228d-47dd-9fd3-5c6d9b5f606f)
 
 BlueStacks is compatible with Hyper-V.
-Supports the default ADB port `5555`. Some installations may use other ports, if 5555 is already taken or if permissions are missing to listen to the port.
+Supports the default ADB port `5555`. Some installations may use other ports for various reasons.
 
 # LDPlayer 9
 
