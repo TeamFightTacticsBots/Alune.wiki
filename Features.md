@@ -11,3 +11,4 @@ Existing features are listed in our primary README. Here you will find features 
 1. Giving items to units 
 2. Picking up item orbs
 3. Selling item anvils
+4. Having a UI in which the settings can be adjusted instead of a configuration file
