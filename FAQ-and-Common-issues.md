@@ -14,3 +14,7 @@ If you are stuck in loading screen while using Alune, try a different Emulator. 
 # Bot is not buying XP
 
 If Alune is not buying XP (or not pressing other advertised buttons), try switching the app language to English. Some emulators support this in emulator settings, for other emulators you need to change the language inside the Android settings.
+
+# Bot is not accepting the queue or clicking play
+
+There seems to be an issue with screen recording in some emulators. If the bot does not interact with buttons consistently, try setting `enabled` to `false` under `screen_record` in the `config.yaml`.
